@@ -4,7 +4,7 @@
     <img src="logo.svg" alt="Flipt" width=275 height=96 />
 </p>
 
-<p align="center">The Git-native, enterprise-ready feature management platform that developers love</p>
+<p align="center">The Git-native, enterprise-ready feature management platform that developers love.</p>
 
 <hr />
 
